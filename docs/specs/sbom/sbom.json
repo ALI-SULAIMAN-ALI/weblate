@@ -1,7 +1,7 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.6",
-  "serialNumber": "urn:uuid:3090d11e-939a-5866-bb13-83df3c41a276",
+  "serialNumber": "urn:uuid:0859f365-fdf7-5d80-bf22-1cf7d2547490",
   "version": 1,
   "metadata": {
     "tools": [
@@ -1165,10 +1165,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "asgiref-13@3.11.0",
+      "bom-ref": "asgiref-13@3.11.1",
       "name": "asgiref",
-      "version": "3.11.0",
-      "purl": "pkg:pypi/asgiref@3.11.0"
+      "version": "3.11.1",
+      "purl": "pkg:pypi/asgiref@3.11.1"
     },
     {
       "type": "library",
@@ -1227,17 +1227,17 @@
     },
     {
       "type": "library",
-      "bom-ref": "boto3-21@1.42.39",
+      "bom-ref": "boto3-21@1.42.44",
       "name": "boto3",
-      "version": "1.42.39",
-      "purl": "pkg:pypi/boto3@1.42.39"
+      "version": "1.42.44",
+      "purl": "pkg:pypi/boto3@1.42.44"
     },
     {
       "type": "library",
-      "bom-ref": "botocore-22@1.42.39",
+      "bom-ref": "botocore-22@1.42.44",
       "name": "botocore",
-      "version": "1.42.39",
-      "purl": "pkg:pypi/botocore@1.42.39"
+      "version": "1.42.44",
+      "purl": "pkg:pypi/botocore@1.42.44"
     },
     {
       "type": "library",
@@ -1434,10 +1434,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "disposable-email-domains-48@0.0.157",
+      "bom-ref": "disposable-email-domains-48@0.0.160",
       "name": "disposable-email-domains",
-      "version": "0.0.157",
-      "purl": "pkg:pypi/disposable-email-domains@0.0.157"
+      "version": "0.0.160",
+      "purl": "pkg:pypi/disposable-email-domains@0.0.160"
     },
     {
       "type": "library",
@@ -1742,17 +1742,17 @@
     },
     {
       "type": "library",
-      "bom-ref": "grpcio-92@1.76.0",
+      "bom-ref": "grpcio-92@1.78.0",
       "name": "grpcio",
-      "version": "1.76.0",
-      "purl": "pkg:pypi/grpcio@1.76.0"
+      "version": "1.78.0",
+      "purl": "pkg:pypi/grpcio@1.78.0"
     },
     {
       "type": "library",
-      "bom-ref": "grpcio-status-93@1.76.0",
+      "bom-ref": "grpcio-status-93@1.78.0",
       "name": "grpcio-status",
-      "version": "1.76.0",
-      "purl": "pkg:pypi/grpcio-status@1.76.0"
+      "version": "1.78.0",
+      "purl": "pkg:pypi/grpcio-status@1.78.0"
     },
     {
       "type": "library",
@@ -1847,10 +1847,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "jiter-107@0.12.0",
+      "bom-ref": "jiter-107@0.13.0",
       "name": "jiter",
-      "version": "0.12.0",
-      "purl": "pkg:pypi/jiter@0.12.0"
+      "version": "0.13.0",
+      "purl": "pkg:pypi/jiter@0.13.0"
     },
     {
       "type": "library",
@@ -1910,10 +1910,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "marshmallow-116@4.2.1",
+      "bom-ref": "marshmallow-116@4.2.2",
       "name": "marshmallow",
-      "version": "4.2.1",
-      "purl": "pkg:pypi/marshmallow@4.2.1"
+      "version": "4.2.2",
+      "purl": "pkg:pypi/marshmallow@4.2.2"
     },
     {
       "type": "library",
@@ -1959,10 +1959,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "openai-123@2.16.0",
+      "bom-ref": "openai-123@2.17.0",
       "name": "openai",
-      "version": "2.16.0",
-      "purl": "pkg:pypi/openai@2.16.0"
+      "version": "2.17.0",
+      "purl": "pkg:pypi/openai@2.17.0"
     },
     {
       "type": "library",
@@ -2022,10 +2022,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "proto-plus-132@1.27.0",
+      "bom-ref": "proto-plus-132@1.27.1",
       "name": "proto-plus",
-      "version": "1.27.0",
-      "purl": "pkg:pypi/proto-plus@1.27.0"
+      "version": "1.27.1",
+      "purl": "pkg:pypi/proto-plus@1.27.1"
     },
     {
       "type": "library",
@@ -2335,10 +2335,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "sentry-sdk-175@2.51.0",
+      "bom-ref": "sentry-sdk-175@2.52.0",
       "name": "sentry-sdk",
-      "version": "2.51.0",
-      "purl": "pkg:pypi/sentry-sdk@2.51.0"
+      "version": "2.52.0",
+      "purl": "pkg:pypi/sentry-sdk@2.52.0"
     },
     {
       "type": "library",
@@ -2349,10 +2349,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "setuptools-177@80.10.2",
+      "bom-ref": "setuptools-177@81.0.0",
       "name": "setuptools",
-      "version": "80.10.2",
-      "purl": "pkg:pypi/setuptools@80.10.2"
+      "version": "81.0.0",
+      "purl": "pkg:pypi/setuptools@81.0.0"
     },
     {
       "type": "library",
@@ -2426,10 +2426,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "tqdm-188@4.67.2",
+      "bom-ref": "tqdm-188@4.67.3",
       "name": "tqdm",
-      "version": "4.67.2",
-      "purl": "pkg:pypi/tqdm@4.67.2"
+      "version": "4.67.3",
+      "purl": "pkg:pypi/tqdm@4.67.3"
     },
     {
       "type": "library",
@@ -2489,10 +2489,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "ua-parser-builtins-197@202601",
+      "bom-ref": "ua-parser-builtins-197@202602",
       "name": "ua-parser-builtins",
-      "version": "202601",
-      "purl": "pkg:pypi/ua-parser-builtins@202601"
+      "version": "202602",
+      "purl": "pkg:pypi/ua-parser-builtins@202602"
     },
     {
       "type": "library",
@@ -2545,10 +2545,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "wcwidth-205@0.5.3",
+      "bom-ref": "wcwidth-205@0.6.0",
       "name": "wcwidth",
-      "version": "0.5.3",
-      "purl": "pkg:pypi/wcwidth@0.5.3"
+      "version": "0.6.0",
+      "purl": "pkg:pypi/wcwidth@0.6.0"
     },
     {
       "type": "library",
@@ -2601,10 +2601,10 @@
     },
     {
       "type": "library",
-      "bom-ref": "wrapt-213@2.1.0",
+      "bom-ref": "wrapt-213@2.1.1",
       "name": "wrapt",
-      "version": "2.1.0",
-      "purl": "pkg:pypi/wrapt@2.1.0"
+      "version": "2.1.1",
+      "purl": "pkg:pypi/wrapt@2.1.1"
     },
     {
       "type": "library",
@@ -2853,7 +2853,7 @@
       ]
     },
     {
-      "ref": "asgiref-13@3.11.0",
+      "ref": "asgiref-13@3.11.1",
       "dependsOn": []
     },
     {
@@ -2888,15 +2888,15 @@
       ]
     },
     {
-      "ref": "boto3-21@1.42.39",
+      "ref": "boto3-21@1.42.44",
       "dependsOn": [
-        "botocore-22@1.42.39",
+        "botocore-22@1.42.44",
         "jmespath-108@0.10.0",
         "s3transfer-174@0.16.0"
       ]
     },
     {
-      "ref": "botocore-22@1.42.39",
+      "ref": "botocore-22@1.42.44",
       "dependsOn": [
         "jmespath-108@0.10.0",
         "python-dateutil-151@2.9.0.post0",
@@ -3000,7 +3000,7 @@
       "ref": "crochet-39@2.1.1",
       "dependsOn": [
         "twisted-191@25.5.0",
-        "wrapt-213@2.1.0"
+        "wrapt-213@2.1.1"
       ]
     },
     {
@@ -3045,7 +3045,7 @@
       "dependsOn": []
     },
     {
-      "ref": "disposable-email-domains-48@0.0.157",
+      "ref": "disposable-email-domains-48@0.0.160",
       "dependsOn": []
     },
     {
@@ -3056,7 +3056,7 @@
       "ref": "django-50@5.2.11",
       "dependsOn": [
         "argon2-cffi-10@25.1.0",
-        "asgiref-13@3.11.0",
+        "asgiref-13@3.11.1",
         "sqlparse-184@0.5.5",
         "tzdata-194@2025.3"
       ]
@@ -3097,14 +3097,14 @@
     {
       "ref": "django-cors-headers-55@4.9.0",
       "dependsOn": [
-        "asgiref-13@3.11.0",
+        "asgiref-13@3.11.1",
         "django-50@5.2.11"
       ]
     },
     {
       "ref": "django-countries-56@8.2.0",
       "dependsOn": [
-        "asgiref-13@3.11.0",
+        "asgiref-13@3.11.1",
         "typing-extensions-192@4.15.0"
       ]
     },
@@ -3284,9 +3284,9 @@
       "dependsOn": [
         "google-auth-83@2.48.0",
         "googleapis-common-protos-89@1.72.0",
-        "grpcio-92@1.76.0",
-        "grpcio-status-93@1.76.0",
-        "proto-plus-132@1.27.0",
+        "grpcio-92@1.78.0",
+        "grpcio-status-93@1.78.0",
+        "proto-plus-132@1.27.1",
         "protobuf-133@6.33.5",
         "requests-163@2.32.5"
       ]
@@ -3324,8 +3324,8 @@
         "google-auth-83@2.48.0",
         "google-cloud-core-84@2.5.0",
         "grpc-google-iam-v1-91@0.14.3",
-        "grpcio-92@1.76.0",
-        "proto-plus-132@1.27.0",
+        "grpcio-92@1.78.0",
+        "proto-plus-132@1.27.1",
         "protobuf-133@6.33.5"
       ]
     },
@@ -3342,7 +3342,7 @@
     {
       "ref": "googleapis-common-protos-89@1.72.0",
       "dependsOn": [
-        "grpcio-92@1.76.0",
+        "grpcio-92@1.78.0",
         "protobuf-133@6.33.5"
       ]
     },
@@ -3356,21 +3356,21 @@
       "ref": "grpc-google-iam-v1-91@0.14.3",
       "dependsOn": [
         "googleapis-common-protos-89@1.72.0",
-        "grpcio-92@1.76.0",
+        "grpcio-92@1.78.0",
         "protobuf-133@6.33.5"
       ]
     },
     {
-      "ref": "grpcio-92@1.76.0",
+      "ref": "grpcio-92@1.78.0",
       "dependsOn": [
         "typing-extensions-192@4.15.0"
       ]
     },
     {
-      "ref": "grpcio-status-93@1.76.0",
+      "ref": "grpcio-status-93@1.78.0",
       "dependsOn": [
         "googleapis-common-protos-89@1.72.0",
-        "grpcio-92@1.76.0",
+        "grpcio-92@1.78.0",
         "protobuf-133@6.33.5"
       ]
     },
@@ -3445,7 +3445,7 @@
       ]
     },
     {
-      "ref": "jiter-107@0.12.0",
+      "ref": "jiter-107@0.13.0",
       "dependsOn": []
     },
     {
@@ -3492,8 +3492,8 @@
     {
       "ref": "logging-gelf-113@0.0.32",
       "dependsOn": [
-        "marshmallow-116@4.2.1",
-        "setuptools-177@80.10.2"
+        "marshmallow-116@4.2.2",
+        "setuptools-177@81.0.0"
       ]
     },
     {
@@ -3505,7 +3505,7 @@
       "dependsOn": []
     },
     {
-      "ref": "marshmallow-116@4.2.1",
+      "ref": "marshmallow-116@4.2.2",
       "dependsOn": []
     },
     {
@@ -3533,15 +3533,15 @@
       "dependsOn": []
     },
     {
-      "ref": "openai-123@2.16.0",
+      "ref": "openai-123@2.17.0",
       "dependsOn": [
         "anyio-9@4.12.1",
         "distro-49@1.9.0",
         "httpx-98@0.28.1",
-        "jiter-107@0.12.0",
+        "jiter-107@0.13.0",
         "pydantic-141@2.12.5",
         "sniffio-181@1.3.1",
-        "tqdm-188@4.67.2",
+        "tqdm-188@4.67.3",
         "typing-extensions-192@4.15.0"
       ]
     },
@@ -3580,11 +3580,11 @@
     {
       "ref": "prompt-toolkit-131@3.0.52",
       "dependsOn": [
-        "wcwidth-205@0.5.3"
+        "wcwidth-205@0.6.0"
       ]
     },
     {
-      "ref": "proto-plus-132@1.27.0",
+      "ref": "proto-plus-132@1.27.1",
       "dependsOn": [
         "protobuf-133@6.33.5"
       ]
@@ -3817,11 +3817,11 @@
     {
       "ref": "s3transfer-174@0.16.0",
       "dependsOn": [
-        "botocore-22@1.42.39"
+        "botocore-22@1.42.44"
       ]
     },
     {
-      "ref": "sentry-sdk-175@2.51.0",
+      "ref": "sentry-sdk-175@2.52.0",
       "dependsOn": [
         "certifi-27@2026.1.4",
         "urllib3-202@2.6.3"
@@ -3837,7 +3837,7 @@
       ]
     },
     {
-      "ref": "setuptools-177@80.10.2",
+      "ref": "setuptools-177@81.0.0",
       "dependsOn": []
     },
     {
@@ -3891,7 +3891,7 @@
       "dependsOn": []
     },
     {
-      "ref": "tqdm-188@4.67.2",
+      "ref": "tqdm-188@4.67.3",
       "dependsOn": [
         "colorama-34@0.4.6"
       ]
@@ -3947,11 +3947,11 @@
     {
       "ref": "ua-parser-196@1.0.1",
       "dependsOn": [
-        "ua-parser-builtins-197@202601"
+        "ua-parser-builtins-197@202602"
       ]
     },
     {
-      "ref": "ua-parser-builtins-197@202601",
+      "ref": "ua-parser-builtins-197@202602",
       "dependsOn": []
     },
     {
@@ -3989,7 +3989,7 @@
       "dependsOn": []
     },
     {
-      "ref": "wcwidth-205@0.5.3",
+      "ref": "wcwidth-205@0.6.0",
       "dependsOn": []
     },
     {
@@ -4014,7 +4014,7 @@
         "aliyun-python-sdk-core-5@2.16.0",
         "altcha-6@1.0.0",
         "borgbackup-20@1.4.3",
-        "boto3-21@1.42.39",
+        "boto3-21@1.42.44",
         "celery-26@5.6.2",
         "certifi-27@2026.1.4",
         "charset-normalizer-29@3.4.4",
@@ -4027,7 +4027,7 @@
         "cython-44@3.2.4",
         "dateparser-45@1.3.0",
         "diff-match-patch-47@20241021",
-        "disposable-email-domains-48@0.0.157",
+        "disposable-email-domains-48@0.0.160",
         "django-50@5.2.11",
         "django-appconf-51@1.2.0",
         "django-auth-ldap-52@5.3.0",
@@ -4065,7 +4065,7 @@
         "mistletoe-118@1.5.1",
         "mysqlclient-120@2.2.7",
         "nh3-121@0.3.2",
-        "openai-123@2.16.0",
+        "openai-123@2.17.0",
         "openpyxl-124@3.1.5",
         "packaging-125@26.0",
         "phply-126@1.2.6",
@@ -4085,7 +4085,7 @@
         "regex-162@2026.1.15",
         "requests-163@2.32.5",
         "ruamel-yaml-173@0.19.1",
-        "sentry-sdk-175@2.51.0",
+        "sentry-sdk-175@2.52.0",
         "siphashc-178@2.7",
         "social-auth-app-django-182@5.7.0",
         "social-auth-core-183@4.8.3",
@@ -4138,7 +4138,7 @@
       ]
     },
     {
-      "ref": "wrapt-213@2.1.0",
+      "ref": "wrapt-213@2.1.1",
       "dependsOn": []
     },
     {
